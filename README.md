@@ -157,3 +157,8 @@ See `verify/independent_host.md` for the stranger path (<10 minutes).
 See [LICENSE](LICENSE) for the dual statement and [COMMERCIAL.md](COMMERCIAL.md) for how to request a grant.
 
 Until a commercial grant is issued in writing, AGPLv3 governs all use.
+
+## Related repositories (archived)
+
+- [dual-mechanistic-cryptographic-gate](https://github.com/HeywoodGeblomi/dual-mechanistic-cryptographic-gate): Dual Mechanistic-Cryptographic Gate: dual residual style mechanistic confirmation + cryptographic commitment (SHA-256) must jointly pass for irreversible χ-latch and talent. Archived (read-only); folded here.
+- [dual-residual-gate3-parity](https://github.com/HeywoodGeblomi/dual-residual-gate3-parity): Dual Residual gate-3 parity work on DS1, plus a synthetic core-versus-reference edge comparison. Archived (read-only); folded here.
